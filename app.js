@@ -53,12 +53,20 @@ function duplicateremove(arr) {
 function countVowels(str) {
   let result = 0;
   const vowels = "aeiouAEIOU";
-  const splitStr = str.split("");
-  for (let chr of splitStr) {
-    if (vowels.includes(chr)) result++;
+  const splitText = str.split("");
+
+  for (let num of splitText) {
+    if (vowels.includes(num)) result++;
   }
 
   return result;
 }
 
-console.log(countVowels("aeiou"));
+// console.log(countVowels("hello "));
+
+// get event number
+function getEventNum(arr) {
+  return arr.filter((num) => num % 2 === 0);
+}
+
+// console.log(getEventNum([1, 3, 4, 3, 5, 6, 8]));
