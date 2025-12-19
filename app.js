@@ -14,7 +14,7 @@ function maxNumber(arr) {
   return [max1, max2];
 }
 
-console.log(maxNumber([1, 3, 4, 6]));
+// console.log(maxNumber([1, 3, 4, 6]));
 
 function print10(nums) {
   let arr = [];
@@ -25,7 +25,7 @@ function print10(nums) {
   return arr;
 }
 
-console.log(print10(10));
+// console.log(print10(10));
 
 function printFucntion(num) {
   for (let i = 1; i <= 10; i++) {
@@ -33,7 +33,7 @@ function printFucntion(num) {
   }
 }
 
-printFucntion(10);
+// printFucntion(10);
 
 function duplicateremove(arr) {
   let newarr = [];
@@ -47,4 +47,18 @@ function duplicateremove(arr) {
   return newarr;
 }
 
-console.log(duplicateremove([1, 2, 1, 2, 3, 4, 4, 5, 6, 7]));
+// console.log(duplicateremove([1, 2, 1, 2, 3, 4, 4, 5, 6, 7]));
+
+// countVowels traking
+function countVowels(str) {
+  let result = 0;
+  const vowels = "aeiouAEIOU";
+  const splitStr = str.split("");
+  for (let chr of splitStr) {
+    if (vowels.includes(chr)) result++;
+  }
+
+  return result;
+}
+
+console.log(countVowels("aeiou"));
